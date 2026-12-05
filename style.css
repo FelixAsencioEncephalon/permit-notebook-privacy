@@ -1,0 +1,23 @@
+/* Colors from docs/brand/brand-directions.md (light theme). System fonts only: nothing is loaded from other sites. */
+:root { --bg:#FCF9FC; --text:#201B20; --muted:#544D54; --primary:#704772; --line:#797279; --card:#F3EEF3; }
+* { box-sizing: border-box; }
+html { font-size: 100%; }
+body { margin:0; background:var(--bg); color:var(--text); font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size:1.125rem; line-height:1.6; }
+.skip { position:absolute; left:-999px; }
+.skip:focus { left:1rem; top:1rem; background:var(--bg); color:var(--text); padding:.5rem 1rem; border:2px solid var(--primary); }
+header, main, footer { max-width:42rem; margin:0 auto; padding:1rem 1.25rem; }
+nav ul { list-style:none; display:flex; flex-wrap:wrap; gap:.5rem 1.5rem; margin:0; padding:0; }
+h1 { font-size:2rem; line-height:1.25; margin:1rem 0; }
+h2 { font-size:1.5rem; line-height:1.3; margin:2rem 0 .5rem; }
+p, li { max-width:65ch; }
+a, p, li { overflow-wrap:anywhere; }
+a { color:var(--primary); text-decoration:underline; text-underline-offset:.15em; }
+a:focus-visible { outline:3px solid var(--text); outline-offset:3px; }
+.note { background:var(--card); border-left:6px solid var(--primary); padding:.75rem 1rem; }
+.gap { border:2px dashed var(--line); padding:.75rem 1rem; }
+footer { color:var(--muted); border-top:1px solid var(--line); margin-top:2rem; }
+.platform { border-left:6px solid var(--primary); background:var(--card); padding:.5rem 1rem; margin:1rem 0; }
+.platform > :first-child { margin-top:0; }
+.platform > :last-child { margin-bottom:0; }
+.tag { font-weight:700; }
+.updated { color:var(--muted); font-size:1rem; }
