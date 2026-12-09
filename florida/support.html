@@ -24,6 +24,9 @@
     a { color: #0b4f9c; text-decoration: underline; }
     a:focus-visible { outline: 3px solid #0b4f9c; outline-offset: 2px; }
     .updated { color: #595959; font-size: 0.875rem; }
+    .platform { border-left: 4px solid #0b4f9c; background: #f2f6fb; padding: 0.1rem 1rem; margin: 1rem 0; }
+    .platform p, .platform ul { margin: 0.6rem 0; }
+    .tag { font-weight: 700; }
   </style>
 </head>
 <body>
@@ -33,7 +36,10 @@
   Also see the <a href="index.html">Privacy Policy</a>.</p>
 
   <h2>About the app</h2>
-  <p>Permit Notebook is a free Android study app for the Florida learner permit knowledge test. It has practice questions, mock exams, a review list, a driving log and a test-day checklist. It is written to be read by teens and parents.</p>
+  <p>Permit Notebook is a free study app for Android phones and iPhone, for the Florida learner permit knowledge test. It has practice questions, mock exams, a review list, a driving log and a test-day checklist. It is written to be read by teens and parents.</p>
+  <div class="platform">
+    <p><span class="tag">How this page marks platforms.</span> Text with no label applies to both apps. A box that starts with "Android" applies only to the Android app. A box that starts with "iPhone" applies only to the iPhone app.</p>
+  </div>
   <p>Permit Notebook is an unofficial study aid. It is not from or affiliated with the Florida Department of Highway Safety and Motor Vehicles (FLHSMV), the State of Florida or any government agency. Questions are written in our own words from the Florida Driver License Handbook (revision 08/2023).</p>
 
   <h2>Contact</h2>
@@ -41,12 +47,12 @@
   <p>If something is not working, it helps if you tell us:</p>
   <ul>
     <li>Your phone model.</li>
-    <li>Your Android version.</li>
+    <li>Your Android or iOS version.</li>
     <li>What you did.</li>
     <li>What you saw.</li>
   </ul>
   <p>Please never send passwords or personal documents. We do not need them. If you email us, we see your email address and what you write, and we use it only to answer you.</p>
-  <p>Permit Notebook is made by an individual developer, Felix Asencio, who publishes on Google Play as Encephalon-Dev.</p>
+  <p>Permit Notebook is made by an individual developer, Felix Asencio, who publishes on Google Play as Encephalon-Dev and on the App Store as Felix Asencio.</p>
 
   <h2>Common questions</h2>
 
@@ -56,19 +62,38 @@
 
   <h3>Where is my progress kept? How do I delete it?</h3>
   <p>Your progress, driving log and settings stay on your phone. There is no account. We do not have a copy, so we cannot delete it for you.</p>
-  <p>To erase it: open Settings, then Your data, then Delete my progress. The next screen lists what will be erased, and you confirm there. Your settings stay. You can also clear the app's storage in Android's app settings, or uninstall the app. A copy may remain in your phone's Google backup until its next backup. The <a href="index.html">Privacy Policy</a> explains this in section 7.</p>
+  <p>To erase it: open Settings, then Your data, then Delete my progress. The next screen lists what will be erased, and you confirm there. Your settings stay.</p>
+  <div class="platform">
+    <p><span class="tag">Android.</span> You can also clear the app's storage in Android's app settings, or uninstall the app. A copy may remain in your phone's Google backup until its next backup.</p>
+  </div>
+  <div class="platform">
+    <p><span class="tag">iPhone.</span> You can also delete the app from your iPhone. Your progress is saved on your iPhone and in your iPhone's iCloud backup, so a copy may remain in that backup until its next backup.</p>
+  </div>
+  <p> The <a href="index.html">Privacy Policy</a> explains this in section 7.</p>
 
   <h3>How do I change my ad privacy choices?</h3>
   <p>Open Settings, then Privacy and ads, then Ad privacy choices. In places where Google does not need to ask, that row is turned off and says so. The Privacy and ads group also has a Privacy policy row.</p>
+  <div class="platform">
+    <p><span class="tag">iPhone.</span> The app also shows Apple's tracking prompt once. To change that answer later, open your iPhone's Settings, then Privacy &amp; Security, then Tracking.</p>
+  </div>
 
   <h3>How do reminders work?</h3>
-  <p>The study reminder is off until you turn it on. In Settings, turn on Study reminder and pick a time. Once a day, your phone shows a notification with no sound. To stop it, turn Study reminder off in Settings. If you said no to notifications on your phone, Settings has a button that opens your phone's settings so you can change that.</p>
+  <p>The study reminder is off until you turn it on. In Settings, turn on Study reminder and pick a time. Once a day, your phone shows a notification. It does not show how many questions are on your review list. To stop it, turn Study reminder off in Settings. If you said no to notifications on your phone, Settings has a button that opens your phone's settings so you can change that.</p>
+  <div class="platform">
+    <p><span class="tag">Android.</span> The notification makes no sound.</p>
+  </div>
 
   <h3>What is the home-screen widget?</h3>
-  <p>The widget shows the question of the day. Tap it to answer the question in the app. It is added from your phone's widget list, and the steps differ by phone. It has no answers and no ads.</p>
+  <p>The widget shows the question of the day. Tap it to answer the question in the app. It is added from your phone's widget list, and the steps differ by phone. On iPhone, touch and hold the Home Screen, tap Edit, then Add Widget. It has no answers and no ads.</p>
 
   <h3>How do I make the text larger or reduce motion?</h3>
-  <p>The app uses your phone's text size. In Settings, under Display, the Text size row opens your phone's settings. Also under Display, Reduce motion turns off screen slides and fades. Its choices are Same as my phone, On and Off.</p>
+  <p>The app uses your phone's text size. Under Display in the app's Settings, Reduce motion turns off screen slides and fades. Its choices are Same as my phone, On and Off.</p>
+  <div class="platform">
+    <p><span class="tag">Android.</span> In Settings, under Display, the Text size row opens your phone's settings.</p>
+  </div>
+  <div class="platform">
+    <p><span class="tag">iPhone.</span> The Text size row tells you where to change it: your iPhone's Settings, then Display &amp; Brightness, then Text Size. Reduce motion's "Same as my phone" follows your iPhone's Reduce Motion setting.</p>
+  </div>
 
   <h3>How do I share my driving log?</h3>
   <p>Open Stats, then Driving log, then Share log. You see the exact text first. You can switch on a spreadsheet file (CSV) if you want one; it is off each time. Then tap Share and pick an app from your phone's share sheet. The log is your own record, not an official FLHSMV form. The app holds no name, so none is in the text.</p>
